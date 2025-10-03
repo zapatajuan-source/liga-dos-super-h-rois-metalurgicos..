@@ -1,1 +1,100 @@
-# liga-dos-super-h-rois-metalurgicos..
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Metalgotchi — O Lingotinho</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#efe0c7;--card:#2f2f4f;--accent:#ffd700;}
+    html,body{height:100%;margin:0;font-family:Arial, Helvetica, sans-serif;background:var(--bg);color:#111}
+    .container{max-width:980px;margin:28px auto;padding:18px;display:grid;grid-template-columns:1fr 420px;gap:18px;align-items:start}
+    .card{background:var(--card);color:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,0.25)}
+    header h1{margin:0;color:var(--accent);font-family:'Press Start 2P',monospace;letter-spacing:1px}
+    .status-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    .small-card{background:#3b3b5a;border-radius:8px;padding:10px}
+    .bar{height:14px;background:#4a4a62;border-radius:8px;overflow:hidden;margin-top:8px}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,#00ff88,#00ccff);width:60%}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .btn{background:#444;border:none;padding:10px 12px;border-radius:8px;color:#fff;cursor:pointer}
+    .btn:hover{background:#666;}
+    .visual{background:#fff;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.12);text-align:center}
+    .qr img{width:180px;height:180px;border-radius:8px;border:4px solid #fff;box-shadow:0 6px 12px rgba(0,0,0,0.15)}
+    footer{grid-column:1/-1;margin-top:18px;text-align:center;color:#444;font-size:13px}
+    @media (max-width:920px){.container{grid-template-columns:1fr;padding:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <h1>Metalgotchi — O Lingotinho</h1>
+        <p style="margin:6px 0 0;color:#ddd">Mockup exportável — cuidando do operário, máquinas e forja.</p>
+      </header>
+      <section class="status-grid" aria-label="Indicadores">
+        <div class="small-card" role="group">
+          <strong>Saúde do Metalúrgico 👷‍♂️</strong>
+          <div style="font-size:13px;margin-top:8px;color:#eee">😊 Feliz → bem alimentado, descansado.<br>😐 Neutro → cansado, precisa de pausa.<br>😵 Mal → sem EPI ou excesso de trabalho.</div>
+        </div>
+        <div class="small-card" role="group">
+          <strong>Estado das Máquinas ⚙️</strong>
+          <div style="font-size:13px;margin-top:8px;color:#eee">🟢 Verde 😁 → funcionando bem.<br>🟡 Amarelo 😕 → precisa de lubrificação/limpeza.<br>🔴 Vermelho 😡 → quebrou, precisa conserto.</div>
+        </div>
+        <div class="small-card" role="group">
+          <strong>Energia / Combustível 🔥</strong>
+          <div class="bar" aria-hidden="true"><i style="width:64%"></i></div>
+          <div style="font-size:13px;margin-top:8px;color:#eee">Recarregado ao “alimentar” a forja.</div>
+        </div>
+        <div class="small-card" role="group">
+          <strong>Humor do Bicho 🐾</strong>
+          <div style="font-size:13px;margin-top:8px;color:#eee">😀 Feliz se o metalúrgico e as máquinas estão bem.<br>☹️ Triste se algo não é cuidado.</div>
+        </div>
+      </section>
+      <section style="margin-top:14px">
+        <strong>Ações do Jogador 🎮</strong>
+        <div class="actions" role="toolbar" aria-label="Ações do Jogador">
+          <button class="btn" onclick="alert('Ação: Dar comida (demo)')">🍞 Dar comida</button>
+          <button class="btn" onclick="alert('Ação: Manutenção (demo)')">🧯 Manutenção</button>
+          <button class="btn" onclick="alert('Ação: Colocar EPI (demo)')">🛡️ Segurança</button>
+          <button class="btn" onclick="alert('Ação: Produção (demo)')">🔨 Produção</button>
+        </div>
+      </section>
+    </div>
+    <aside class="visual">
+      <!-- Mascote em SVG -->
+      <svg width="220" height="220" viewBox="0 0 32 32" style="background:#efe0c7;border-radius:8px;padding:8px">
+        <rect width="32" height="32" fill="#efe0c7"/>
+        <rect x="10" y="9" width="12" height="12" fill="#d95d3d" stroke="#111"/>
+        <rect x="14" y="12" width="4" height="3" fill="#ffd155" stroke="#111"/>
+        <rect x="11" y="3" width="10" height="7" fill="#f2b07a" stroke="#111"/>
+        <rect x="9" y="1" width="14" height="3" fill="#f5b332" stroke="#111"/>
+        <rect x="10" y="3" width="12" height="1" fill="#e09220" stroke="#111"/>
+        <rect x="13" y="5" width="1" height="1" fill="#111"/>
+        <rect x="18" y="5" width="1" height="1" fill="#111"/>
+        <rect x="15" y="6" width="2" height="1" fill="#111"/>
+      </svg>
+      <h3 style="margin:12px 0 6px">Acesse pelo celular</h3>
+      <div class="qr">
+        <!-- QR code já pronto para https://zapatajuan-source.github.io/liga-dos-super-h-rois-metalurgicos/metalgotchi.html -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=https%3A%2F%2Fzapatajuan-source.github.io%2Fliga-dos-super-h-rois-metalurgicos%2Fmetalgotchi.html&size=180x180" alt="QR Code para Metalgotchi">
+      </div>
+      <p style="font-size:13px;color:#444;margin-top:10px">Escaneie para abrir o site (QR code real para o endereço do site).</p>
+    </aside>
+    <footer>
+      <div style="max-width:780px;margin:0 auto;color:#666">Este é um arquivo HTML exportável. Abra localmente ou publique online (GitHub Pages). © Metalgotchi — demo</div>
+    </footer>
+  </div>
+  <script>
+    // Animação visual da barra de energia (simulação)
+    document.addEventListener('DOMContentLoaded', function(){ 
+      const i = document.querySelector('.bar > i');
+      let v = 64;
+      setInterval(()=>{ 
+        v += (Math.random()*10-5);
+        if(v<8) v=8; if(v>96) v=96;
+        i.style.width = v + '%';
+      },1200);
+    });
+  </script>
+</body>
+</html>
